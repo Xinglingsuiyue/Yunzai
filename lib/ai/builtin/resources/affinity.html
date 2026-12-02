@@ -73,6 +73,12 @@
       min-width: 0;
       padding: 7px 0;
     }
+    .item.self {
+      margin: 0 -8px;
+      padding: 7px 8px;
+      border-radius: 8px;
+      background: #e9f4e4;
+    }
     .name {
       flex: 1;
       min-width: 0;
@@ -126,7 +132,7 @@
     {{each bands band}}
     <div class="grid" style="grid-template-columns: repeat({{band.cols}}, {{band.colWidth}}); grid-template-rows: repeat({{band.rowCount}}, auto);">
       {{each band.rows row}}
-      <div class="item">
+      <div class="item{{if row.me}} self{{/if}}">
         <span class="name">{{row.name}}</span>
         <span class="uid">{{row.uid}}</span>
         <span class="score {{row.tone}}">{{row.score}}</span>
