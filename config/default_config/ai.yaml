@@ -55,6 +55,8 @@ triggerKeywords: []
 groupTrigger: ""
 # 回复时是否引用原消息
 replyQuote: false
+# 被回复的消息之后又来了这么多条时，自动改用引用回复（0 关闭）；与上面「每条都引用」分开
+autoQuoteGap: 5
 # 是否响应别人戳一戳
 pokeReply: false
 # 主人发言时无需 @ /前缀
