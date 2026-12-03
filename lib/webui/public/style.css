@@ -4719,6 +4719,13 @@ a.plugin-link:hover { color: var(--blue); }
 
 .ai-msg.user { background: var(--card); }
 
+.ai-msg.undelivered {
+  border-style: dashed;
+  border-color: var(--red);
+  background: var(--red-bg);
+}
+.ai-msg.undelivered .ai-msg-text { opacity: 0.7; }
+
 .ai-msg-head {
   display: flex;
   align-items: center;
