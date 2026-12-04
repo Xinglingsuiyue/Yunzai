@@ -122,3 +122,5 @@ kbMergeSimilarity: 0.85
 
 # 主人称呼，用于 {master_name} 占位符和 AI 对主人的称呼
 masterName: ""
+# 内置联网时钟
+networkClock: true
