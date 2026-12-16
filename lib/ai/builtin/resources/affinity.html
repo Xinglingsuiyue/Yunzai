@@ -6,9 +6,23 @@
   <title>好感度</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    @font-face {
+      font-family: "Affinity Tai Tham";
+      src: url("{{affinityFonts}}NotoSansTaiTham-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-display: block;
+      unicode-range: U+1A20-1AAF;
+    }
+    @font-face {
+      font-family: "Affinity Limbu";
+      src: url("{{affinityFonts}}NotoSansLimbu-Regular.ttf") format("truetype");
+      font-weight: 400;
+      font-display: block;
+      unicode-range: U+1900-194F;
+    }
     html, body { background: transparent; }
     body {
-      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", "Segoe UI Emoji", "Segoe UI Symbol", "Nirmala UI", "Leelawadee UI", "Himalaya", "Yu Gothic", "Affinity Tai Tham", "Affinity Limbu", sans-serif;
       color: #3b4737;
       -webkit-font-smoothing: antialiased;
     }
